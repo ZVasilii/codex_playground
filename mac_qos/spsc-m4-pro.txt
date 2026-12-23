@@ -1,0 +1,32 @@
+1 P>P 27.229 Mmsg/s producer: 0=2 9=36 10=126 11=92 consumer: 3=2 8=156 9=96 11=2
+1 P>E 5.028 Mmsg/s producer: 4=199 5=43 9=12 11=2 consumer: 0=36 1=64 2=80 3=76
+1 E>P 16.325 Mmsg/s producer: 0=30 1=86 2=71 3=69 consumer: 5=256
+1 E>E 35.127 Mmsg/s producer: 0=37 1=70 2=69 3=80 consumer: 0=69 1=70 2=53 3=64
+2 P>E 4.419 Mmsg/s producer: 0=11 2=1 8=238 11=6 consumer: 0=35 1=78 2=86 3=57
+2 E>P 19.486 Mmsg/s producer: 0=47 1=103 2=38 3=68 consumer: 8=256
+2 E>E 34.361 Mmsg/s producer: 0=55 1=57 2=79 3=65 consumer: 0=52 1=51 2=96 3=57
+2 P>P 26.749 Mmsg/s producer: 3=4 9=159 11=93 consumer: 2=4 8=137 10=115
+3 E>P 19.154 Mmsg/s producer: 0=46 1=114 2=31 3=65 consumer: 4=251 5=5
+3 E>E 33.656 Mmsg/s producer: 0=56 1=46 2=91 3=63 consumer: 0=40 1=104 2=50 3=62
+3 P>P 28.750 Mmsg/s producer: 0=1 2=5 3=1 8=94 9=76 11=79 consumer: 0=3 3=4 8=32 9=88 10=79 11=50
+3 P>E 4.480 Mmsg/s producer: 9=221 10=2 11=33 consumer: 0=48 1=87 2=62 3=59
+4 E>E 43.402 Mmsg/s producer: 0=57 1=75 2=61 3=63 consumer: 0=49 1=96 2=62 3=49
+4 P>P 29.009 Mmsg/s producer: 1=8 4=39 8=130 10=79 consumer: 2=8 5=39 9=100 10=5 11=104
+4 P>E 5.503 Mmsg/s producer: 4=163 5=69 6=24 consumer: 0=35 1=99 2=67 3=55
+4 E>P 16.863 Mmsg/s producer: 0=41 1=73 2=91 3=51 consumer: 4=256
+5 P>P 31.361 Mmsg/s producer: 5=151 7=105 consumer: 4=124 6=122 7=10
+5 P>E 5.144 Mmsg/s producer: 8=121 11=135 consumer: 0=39 1=83 2=72 3=62
+5 E>P 19.823 Mmsg/s producer: 0=36 1=97 2=72 3=51 consumer: 8=125 11=131
+5 E>E 33.579 Mmsg/s producer: 0=36 1=87 2=80 3=53 consumer: 0=48 1=68 2=60 3=80
+6 P>E 4.635 Mmsg/s producer: 1=1 2=15 4=170 8=70 consumer: 0=47 1=81 2=71 3=57
+6 E>P 16.078 Mmsg/s producer: 0=22 1=100 2=82 3=52 consumer: 6=256
+6 E>E 38.930 Mmsg/s producer: 0=47 1=90 2=48 3=71 consumer: 0=55 1=66 2=79 3=56
+6 P>P 27.901 Mmsg/s producer: 0=3 2=1 3=1 8=75 10=103 11=73 consumer: 1=4 2=1 3=1 8=49 9=128 11=73
+7 E>P 19.888 Mmsg/s producer: 0=24 1=90 2=95 3=47 consumer: 9=256
+7 E>E 36.631 Mmsg/s producer: 0=43 1=73 2=74 3=66 consumer: 0=59 1=70 2=51 3=76
+7 P>P 27.865 Mmsg/s producer: 0=1 3=9 8=11 9=142 11=93 consumer: 1=5 2=5 8=142 9=7 10=97
+7 P>E 5.166 Mmsg/s producer: 4=36 8=218 11=2 consumer: 0=43 1=99 2=61 3=53
+8 E>E 33.568 Mmsg/s producer: 0=39 1=76 2=74 3=67 consumer: 0=44 1=81 2=60 3=71
+8 P>P 28.343 Mmsg/s producer: 2=3 9=150 11=103 consumer: 1=3 8=147 10=106
+8 P>E 4.144 Mmsg/s producer: 11=256 consumer: 0=49 1=88 2=65 3=54
+8 E>P 18.927 Mmsg/s producer: 0=35 1=90 2=81 3=50 consumer: 4=146 8=110
